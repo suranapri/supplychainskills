@@ -2,6 +2,8 @@
 
 Free, practitioner-tested AI skills for supply chain work at multi-channel e-commerce brands. Each skill is a folder you give to Claude. It asks a few questions about how your business works, checks your data, and gives you back a live Excel workbook and a short memo.
 
+Created by [Priyanka Surana](https://www.linkedin.com/in/priyanka-surana-patni/).
+
 Website: [supplychainskills.ai](https://supplychainskills.ai)
 
 ## The skills
@@ -44,6 +46,7 @@ Your data stays in your own Claude workspace. Sample files use fictional brands 
 
 - Results are a read of your own data to decide where to look harder, not financial, legal or tax advice.
 - Rules of thumb and defaults are dated and editable on each workbook's Assumptions tab.
+- The skills are built only on public information, with nothing confidential or proprietary from any employer. They are not affiliated with or endorsed by Amazon or any other company named.
 
 ## Download a ready-made zip
 
